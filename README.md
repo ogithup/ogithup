@@ -1,4 +1,4 @@
-<!-- ========================================================= -->
+li<!-- ========================================================= -->
 
 <!--                      PROFILE HEADER                       -->
 
@@ -508,7 +508,7 @@ I am interested in collaborating on projects related to:
     />
   </a>
 
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/">
+  <a href="https://www.linkedin.com/in/oğuz-aladağ-46a86a253/">
     <img
       src="https://img.shields.io/badge/LinkedIn-Oğuz_Aladağ-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"
       alt="LinkedIn Profile"
